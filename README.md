@@ -28,11 +28,11 @@ And I have a blog, you can learn more about me from here 👉 [cry4o4n0tfound.cn
 
 *Auto-updated from [bookmark.cry4o4n0tfound.cc](https://bookmark.cry4o4n0tfound.cc)*
 
+- [https://ken.arneson.name/2015/11/the-value-of-not-getting-to-the-point/](https://ken.arneson.name/2015/11/the-value-of-not-getting-to-the-point/) - 2026-10-16
 - [正则表达式30分钟入门教程](https://deerchao.cn/tutorials/regex/regex.htm) - 2026-09-01
 - [Hecto: Build your own text editor in Rust | Hacker News](https://news.ycombinator.com/item?id=25809288) - 2026-07-29
 - [Miguel Salinas on X: "We rewrote our agent to run entirely in a Durable Object with Pi, Agents SDK and Code Mode" / X](https://x.com/vercantez/status/2082138839888589200) - 2026-07-29
 - [Upgrading the Cloudflare China Network: better performance and security through product innovation and partnership | The Cloudflare Blog](https://blog.cloudflare.com/upgrading-the-cloudflare-china-network/) - 2026-07-28
-- [终端模拟器剖析 :: Aram Drevekenin - 终端开发者与 Zellij 创建者 --- Anatomy of a Terminal Emulator :: Aram Drevekenin - Terminal Developer & Creator of Zellij](https://poor.dev/blog/terminal-anatomy/) - 2026-07-26
 
 ## Tech Stack
 
