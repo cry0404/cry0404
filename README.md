@@ -18,11 +18,11 @@ And I have a blog, you can learn more about me from here 👉 [cry4fun.com](http
 
 *Auto-updated from [cry4fun.com](https://cry4fun.com)*
 
-- [人与大模型Ⅱ](https://cry4o4n0tfound.cn/blog/%E4%BA%BA%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E2%85%B1/) - 2026-04-11
-- [我如何使用 Claude Code](https://cry4o4n0tfound.cn/blog/%E6%88%91%E7%9A%84claude-code-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%A1%88/) - 2025-12-09
-- [人与大模型](https://cry4o4n0tfound.cn/blog/%E4%BA%BA%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B/) - 2025-10-26
-- [Just for Fun](https://cry4o4n0tfound.cn/blog/just-for-fun/) - 2025-08-04
-- [CS144-lab5](https://cry4o4n0tfound.cn/blog/cs144-lab5/) - 2025-04-13
+- [一些近况](https://cry4fun.com/zh-CN/blog/yi-xie-jin-kuang/) - 2026-12-10
+- [人与大模型Ⅱ](https://cry4fun.com/zh-CN/blog/ren-yu-da-mo-xing-2/) - 2026-04-11
+- [我如何使用 Claude Code](https://cry4fun.com/zh-CN/blog/wo-ru-he-shi-yong-claude-code/) - 2025-12-09
+- [人与大模型](https://cry4fun.com/zh-CN/blog/ren-yu-da-mo-xing/) - 2025-10-26
+- [Just for Fun](https://cry4fun.com/zh-CN/blog/just-for-fun/) - 2025-08-04
 
 ## Recent Bookmarks
 
