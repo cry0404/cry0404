@@ -11,7 +11,7 @@ from typing import List, Dict
 import requests
 import urllib3
 
-BLOG_RSS_URL = "https://cry4o4n0tfound.cn/atom.xml"
+BLOG_RSS_URL = "https://cry4fun.com/atom.xml"
 BOOKMARK_RSS_URL = "https://bookmark.cry4o4n0tfound.cc/feeds/shared"
 README_PATH = "README.md"
 MAX_POSTS = 5
@@ -102,7 +102,7 @@ def update_readme(posts: List[Dict], bookmarks: List[Dict]):
     blog_section = ""
     if posts:
         blog_section = "## Latest Blog Posts\n\n"
-        blog_section += f"*Auto-updated from [cry4o4n0tfound.cn](https://cry4o4n0tfound.cn)*\n\n"
+        blog_section += f"*Auto-updated from [cry4fun.com](https://cry4fun.com)*\n\n"
         
         for post in posts:
             # 清理标题中的特殊字符，避免Markdown解析问题
@@ -137,7 +137,7 @@ def update_readme(posts: List[Dict], bookmarks: List[Dict]):
             new_content = re.sub(blog_pattern, blog_section.strip() + '\n\n', new_content, flags=re.DOTALL)
         else:
             # 如果不存在博客部分，在个人介绍后添加
-            intro_pattern = r'(And I have a blog, you can learn more about me from here 👉 \[cry4o4n0tfound\.cn\]\(https://cry4o4n0tfound\.cn\)\.\n\n)'
+            intro_pattern = r'(And I have a blog, you can learn more about me from here 👉 \[cry4fun\.com\]\(https://cry4fun\.com\)\.\n\n)'
             if re.search(intro_pattern, new_content, re.DOTALL):
                 new_content = re.sub(intro_pattern, r'\1' + blog_section, new_content)
             else:
